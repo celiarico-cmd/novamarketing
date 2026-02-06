@@ -1,0 +1,28 @@
+{
+  "name": "novamarketing",
+  "version": "1.0.0",
+  "description": "Nova Marketing - Video de marketing creado con Remotion y Claude Code",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx remotion studio src/index.ts",
+    "build": "npx remotion render src/index.ts NovaMarketing out/video.mp4",
+    "preview": "npx remotion preview src/index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:39286/git/celiarico-cmd/novamarketing"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@remotion/cli": "4.0.419",
+    "@remotion/player": "4.0.419",
+    "@types/react": "19.2.13",
+    "@types/react-dom": "19.2.3",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.419",
+    "typescript": "5.9.3"
+  }
+}
